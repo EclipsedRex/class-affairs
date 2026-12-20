@@ -1,0 +1,20 @@
+{
+  "name": "class-affairs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "班级事务管理系统 —— 实验二（B/S 架构 + 三层架构 + RESTful + 前后端分离）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install",
+    "db:reset": "node backend/scripts/db-reset.js",
+    "dev": "node scripts/dev.js",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+  }
+}

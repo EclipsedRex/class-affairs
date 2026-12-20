@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+.tools/
+frontend/dist/
+database/*.db
+*.db-journal
+*.db-wal
+*.db-shm
+backend/.env
+.DS_Store
+Thumbs.db
+
+# 报告中间产物与截图按需提交：screenshots/ 保留，Word 锁文件忽略
+~$*.docx

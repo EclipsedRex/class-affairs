@@ -1,0 +1,19 @@
+{
+  "name": "class-affairs-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "班级事务管理系统前端：Vue 3 + Vite（表现层：页面展示与异步请求）",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.4"
+  }
+}
