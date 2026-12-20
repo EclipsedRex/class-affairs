@@ -1,6 +1,6 @@
 # 班务簿 · 班级事务管理系统
 
-实验二「班级事务管理系统」：B/S 架构 + 三层架构 + RESTful + 前后端分离，简单实现。
+「班级事务管理系统」：B/S 架构 + 三层架构 + RESTful + 前后端分离，简单实现。
 
 - **后端**：Node.js 24 + Express 5 + 内置 `node:sqlite`（三层：`controller / service / dao`）
 - **前端**：Vue 3 + Vite
